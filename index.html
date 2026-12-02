@@ -1,0 +1,375 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SEO-Studio</title>
+<style>
+body{margin:0;background:#0d1117;color:#e6edf3;font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;line-height:1.6}
+main{max-width:860px;margin:0 auto;padding:48px 24px}
+h1{font-size:2rem;margin:0 0 8px}
+.desc{color:#9da7b3;font-size:1.1rem;margin:0 0 8px}
+.forknote{background:#1c2129;border:1px solid #30363d;border-radius:8px;padding:10px 14px;color:#9da7b3;font-size:.9rem;margin:16px 0}
+.forknote a{color:#6ea8fe}
+article{background:#161b22;border:1px solid #30363d;border-radius:10px;padding:24px 28px;margin-top:20px}
+article h1,article h2,article h3{margin-top:1.2em}
+article a{color:#6ea8fe}
+article img{max-width:100%}
+article pre{background:#0d1117;padding:12px;border-radius:8px;overflow-x:auto}
+article code{background:#1c2129;padding:2px 6px;border-radius:4px;font-size:.9em}
+article pre code{background:none;padding:0}
+footer{margin-top:28px;font-size:.95rem}
+footer a{color:#6ea8fe;text-decoration:none;border:1px solid #30363d;border-radius:8px;padding:10px 16px;display:inline-block}
+</style></head><body><main>
+<h1>SEO-Studio</h1>
+<p class="desc">SEO/GEO auditing web app + Chrome extension: technical SEO, structured data, AI-</p>
+<div class="forknote">This is a fork of <a href="https://github.com/nurunnobejisan/SEO-Studio">nurunnobejisan/SEO-Studio</a>, kept for reference and contributions. It is not an original project.</div>
+<article><div align="center">
+<a target="_blank" rel="noopener noreferrer" href="public/nurunnobe-logo.png"><img src="public/nurunnobe-logo.png" alt="SEO &amp; GEO Studio" width="104" style="max-width: 100%;"></a>
+<h1>SEO &amp; GEO Studio</h1>
+<p><strong>Universal SEO auditing, Generative Engine Optimization readiness, and client-ready reporting — in one workspace, with six vertical packs (Hotel &amp; Hospitality as Pack #1).</strong></p>
+<p><a href="https://github.com/nurunnobejisan/SEO-Studio/actions/workflows/ci.yml"><img src="https://camo.githubusercontent.com/1464f5957d920897b284e304071e012cd1a45aa3e9f7d51b594cb81a0dd878e5/68747470733a2f2f696d672e736869656c64732e696f2f6769746875622f616374696f6e732f776f726b666c6f772f7374617475732f6e7572756e6e6f62656a6973616e2f53454f2d53747564696f2f63692e796d6c3f7374796c653d666c61742d737175617265266c6f676f3d676974687562616374696f6e73266c6f676f436f6c6f723d7768697465" alt="CI" data-canonical-src="https://img.shields.io/github/actions/workflow/status/nurunnobejisan/SEO-Studio/ci.yml?style=flat-square&amp;logo=githubactions&amp;logoColor=white" style="max-width: 100%;"></a><br>
+<a href="https://seo-studio-one.vercel.app" rel="nofollow"><img src="https://camo.githubusercontent.com/770d410880a2146f90c5900105bd7432869ab9f8ae882fe0805935f083110175/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f6c6976652d6170702d3066313732613f7374796c653d666c61742d737175617265266c6f676f3d76657263656c266c6f676f436f6c6f723d7768697465" alt="Live" data-canonical-src="https://img.shields.io/badge/live-app-0f172a?style=flat-square&amp;logo=vercel&amp;logoColor=white" style="max-width: 100%;"></a><br>
+<a href="LICENSE"><img src="https://camo.githubusercontent.com/ace855805adc545d36daef6af52d9588d786f35ac8852cf635b9d585bab74d66/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f6c6963656e73652d4d49542d3232633535653f7374796c653d666c61742d737175617265266c6f676f3d6f70656e736f75726365696e6974696174697665266c6f676f436f6c6f723d7768697465" alt="License: MIT" data-canonical-src="https://img.shields.io/badge/license-MIT-22c55e?style=flat-square&amp;logo=opensourceinitiative&amp;logoColor=white" style="max-width: 100%;"></a><br>
+<a href="CHANGELOG.md"><img src="https://camo.githubusercontent.com/0db76f37a65e8cf72e88f34643bee7e89f39df2863b9a02102abe5c6ec5ef9bc/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f76657273696f6e2d332e302e302d3763336165643f7374796c653d666c61742d737175617265266c6f676f3d676974687562266c6f676f436f6c6f723d7768697465" alt="Version" data-canonical-src="https://img.shields.io/badge/version-3.0.0-7c3aed?style=flat-square&amp;logo=github&amp;logoColor=white" style="max-width: 100%;"></a><br>
+<a href="https://nextjs.org" rel="nofollow"><img src="https://camo.githubusercontent.com/8ec71ee019db890e7e1757b9645f43837ffad9c4c21828962f57269f335fb4c9/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f4e6578742e6a732d31342d3030303030303f7374796c653d666c61742d737175617265266c6f676f3d6e657874646f746a73266c6f676f436f6c6f723d7768697465" alt="Next.js" data-canonical-src="https://img.shields.io/badge/Next.js-14-000000?style=flat-square&amp;logo=nextdotjs&amp;logoColor=white" style="max-width: 100%;"></a><br>
+<a href="https://www.typescriptlang.org" rel="nofollow"><img src="https://camo.githubusercontent.com/11a915b20b2438dbf19f04a9dfe058f49f54b4cf2381ff2fcfd067672ffb9533/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f547970655363726970742d352d3331373863363f7374796c653d666c61742d737175617265266c6f676f3d74797065736372697074266c6f676f436f6c6f723d7768697465" alt="TypeScript" data-canonical-src="https://img.shields.io/badge/TypeScript-5-3178c6?style=flat-square&amp;logo=typescript&amp;logoColor=white" style="max-width: 100%;"></a><br>
+<a href="https://www.python.org" rel="nofollow"><img src="https://camo.githubusercontent.com/1933473d0174a98f26db61523778b1f22e1812742f035fe7a76423047126a2f4/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f507974686f6e2d332e31312b2d3337373661623f7374796c653d666c61742d737175617265266c6f676f3d707974686f6e266c6f676f436f6c6f723d7768697465" alt="Python" data-canonical-src="https://img.shields.io/badge/Python-3.11+-3776ab?style=flat-square&amp;logo=python&amp;logoColor=white" style="max-width: 100%;"></a><br>
+<a href="chrome-extension/"><img src="https://camo.githubusercontent.com/af7c9d2bf644eaf98aec24cbbfef035ed8c9221650d53abdd1999ba83428a8d7/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f4368726f6d652d4d616e696665737425323056332d3432383566343f7374796c653d666c61742d737175617265266c6f676f3d676f6f676c656368726f6d65266c6f676f436f6c6f723d7768697465" alt="Chrome MV3" data-canonical-src="https://img.shields.io/badge/Chrome-Manifest%20V3-4285f4?style=flat-square&amp;logo=googlechrome&amp;logoColor=white" style="max-width: 100%;"></a></p>
+<p><a href="https://seo-studio-one.vercel.app" rel="nofollow">Live application</a> ·<br>
+<a href="https://seo-studio-one.vercel.app/seo-studio.zip" rel="nofollow">Download extension</a> ·<br>
+<a href="docs/README.md">Documentation</a> ·<br>
+<a href="CHANGELOG.md">Changelog</a></p>
+</div>
+<hr>
+<p><strong>Problem:</strong> auditing a site for technical SEO, schema and AI-search readiness usually means several tools and guessed numbers. SEO Studio crawls the page, labels each finding as measured, estimated or unavailable, and exports a client-ready report.</p>
+<p><strong>Demo:</strong> the studio workspace and template catalog are shown below; the live app is linked above.</p>
+<p><strong>Quickstart:</strong></p>
+<div class="highlight highlight-source-shell"><pre class="notranslate">npm install
+npm run dev        <span class="pl-c"><span class="pl-c">#</span> open http://localhost:3000</span></pre></div>
+<h2>Overview</h2>
+<p>SEO Studio is a production-oriented SEO &amp; GEO platform for any vertical. It combines a Next.js operator workspace, a Manifest V3 Chrome extension, a measured audit engine, and a Python analysis layer — organized around six vertical packs, starting with Hotel &amp; Hospitality as Pack #1.</p>
+<p>The core rule is simple: <strong>measure, label, or leave blank.</strong> Rankings, search volumes, AI citations, and competitor positions are never invented. When a data source is not connected, the product says so instead of showing a plausible-looking number.</p>
+<markdown-accessiblity-table><table role="table">
+<thead>
+<tr>
+<th>Studio workspace</th>
+<th>Template library</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a target="_blank" rel="noopener noreferrer" href="docs/assets/app-home.jpg"><img src="docs/assets/app-home.jpg" alt="SEO Studio" style="max-width: 100%;"></a></td>
+<td><a target="_blank" rel="noopener noreferrer" href="docs/assets/templates-catalog.jpg"><img src="docs/assets/templates-catalog.jpg" alt="Template catalog" style="max-width: 100%;"></a></td>
+</tr>
+</tbody>
+</table></markdown-accessiblity-table>
+<h2>What it does</h2>
+<h3>Audit and diagnose</h3>
+<ul>
+<li>Crawl a property, parse the rendered page, and produce an 11-dimension audit: technical health, crawlability, on-page SEO, headings, images, Search Console, keywords, schema, GEO readiness, algorithm impact, and a prioritized action plan.</li>
+<li>Parse real JSON-LD, canonical tags, heading hierarchy, metadata, and body content from the live page.</li>
+<li>Track provenance per report section: <strong>measured</strong>, <strong>estimated</strong>, or <strong>unavailable</strong>.</li>
+</ul>
+<h3>Improve Generative Engine Optimization</h3>
+<ul>
+<li>On-page GEO readiness derived from structured data, answer coverage, entity signals, and content depth.</li>
+<li>Schema-family checks for Hotel/LodgingBusiness, Restaurant, Spa, FAQPage, Organization, WebSite, and BreadcrumbList.</li>
+<li>VisibilitySuite import/export for teams that have a licensed AI-visibility provider. Without one, citation metrics stay explicitly unmeasured.</li>
+</ul>
+<h3>Produce client deliverables</h3>
+<ul>
+<li>Export the exact audit the operator is viewing as <strong>HTML, PDF, CSV, or PPTX</strong>.</li>
+<li>Generate executive memos, pitch decks, slide previews, and email drafts from supplied data only.</li>
+<li>No fabricated rankings, fees, revenue estimates, or citation scores in client templates.</li>
+</ul>
+<h3>Operate and integrate</h3>
+<ul>
+<li>Operator console with signed sessions, approval queues, and a fail-closed platform API.</li>
+<li>CMS connectors and reviewable self-healing patch plans for WordPress, Shopify, Webflow, and HTML.</li>
+<li>Chrome side panel for live page inspection, audit overlays, training capture, and OTA rule updates.</li>
+<li>Optional Supabase-backed durable storage; local-first by default.</li>
+</ul>
+<h3>Quality and security</h3>
+<ul>
+<li>DNS-aware SSRF protection with redirect re-validation.</li>
+<li>Per-instance rate limits, CSRF origin checks, and security headers.</li>
+<li>Signed <code class="notranslate">cw_session</code> cookies; platform APIs return <code class="notranslate">401</code> without a valid session.</li>
+<li>Synthetic data is gated behind <code class="notranslate">ALLOW_SIMULATED_DATA</code> and <strong>off by default</strong>.</li>
+<li>CI runs typecheck, lint, <code class="notranslate">train:validate</code>, Vitest, the SEO linter and SEO/TypeScript test gates, <code class="notranslate">brain:eval</code>, and a production build; a second job runs Python ruff + pytest, and a secret scan runs on every push (<code class="notranslate">.github/workflows/ci.yml</code>).</li>
+</ul>
+<h2>Architecture</h2>
+<p><a target="_blank" rel="noopener noreferrer" href="docs/assets/system-architecture.svg"><img src="docs/assets/system-architecture.svg" alt="SEO Studio system architecture" style="max-width: 100%;"></a></p>
+<pre lang="text" class="notranslate"><code class="notranslate">Browser (Chrome MV3)                 Next.js operator workspace
+┌──────────────────────┐             ┌──────────────────────────────┐
+│ Side panel + content │  audit      │ /api/full-audit              │
+│ scripts              │ ──────────► │ /api/audit-report            │
+│ training vault       │             │ /api/platform/*              │
+└──────────────────────┘             └──────────────┬───────────────┘
+                                                    │
+                         ┌──────────────────────────┼──────────────────────────┐
+                         ▼                          ▼                          ▼
+                  rules/ + crawler          reporting writers          CMS / healing
+                  measured audit            HTML PDF CSV PPTX          patch plans
+                         │
+                         ▼
+                  python/ + api/  ·  analyzers, generators, batch tools
+</code></pre>
+<p>See <a href="docs/ARCHITECTURE.md"><code class="notranslate">docs/ARCHITECTURE.md</code></a> for the full component and data-flow reference.</p>
+<h2>Quick start</h2>
+<h3>Prerequisites</h3>
+<ul>
+<li><strong>Node.js 20+</strong></li>
+<li><strong>Python 3.11+</strong></li>
+<li><strong>Chrome/Chromium</strong> for the extension</li>
+<li>Optional: Supabase, Google Search Console, Anthropic, Semrush, VisibilitySuite credentials</li>
+</ul>
+<h3>Run the web app</h3>
+<div class="highlight highlight-source-shell"><pre class="notranslate">git clone https://github.com/nurunnobejisan/SEO-Studio.git
+<span class="pl-c1">cd</span> SEO-Studio
+
+npm ci
+cp .env.example .env.local     <span class="pl-c"><span class="pl-c">#</span> fill only the providers you use</span>
+npm run dev                    <span class="pl-c"><span class="pl-c">#</span> http://localhost:3000</span></pre></div>
+<p>The app starts without third-party credentials. Provider-backed sections declare themselves unavailable until configured.</p>
+<h3>Run the Python tools</h3>
+<div class="highlight highlight-source-shell"><pre class="notranslate">python3.11 -m venv .venv
+<span class="pl-c1">source</span> .venv/bin/activate
+pip install -r requirements.txt
+pytest tests/python -q</pre></div>
+<h3>Build and load the extension</h3>
+<div class="highlight highlight-source-shell"><pre class="notranslate">npm install --prefix chrome-extension
+npm run build:extension</pre></div>
+<p>Then open <code class="notranslate">chrome://extensions</code>, enable <strong>Developer mode</strong>, choose <strong>Load unpacked</strong>, and select <code class="notranslate">chrome-extension/dist</code>.</p>
+<p>The same build also produces <code class="notranslate">public/seo-studio.zip</code> for release uploads.</p>
+<h3>Production build</h3>
+<div class="highlight highlight-source-shell"><pre class="notranslate">npm run build
+npm start</pre></div>
+<h2>Commands</h2>
+<markdown-accessiblity-table><table role="table">
+<thead>
+<tr>
+<th>Command</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code class="notranslate">npm run dev</code></td>
+<td>Start the Next.js development server</td>
+</tr>
+<tr>
+<td><code class="notranslate">npm run build</code></td>
+<td>Production Next.js build</td>
+</tr>
+<tr>
+<td><code class="notranslate">npm run typecheck</code></td>
+<td><code class="notranslate">tsc --noEmit</code></td>
+</tr>
+<tr>
+<td><code class="notranslate">npm run lint</code></td>
+<td>ESLint via Next.js</td>
+</tr>
+<tr>
+<td><code class="notranslate">npm test</code></td>
+<td>Vitest unit and integration suites</td>
+</tr>
+<tr>
+<td><code class="notranslate">npm run lint:seo</code></td>
+<td>10-gate SEO integrity linter</td>
+</tr>
+<tr>
+<td><code class="notranslate">npm run test:seo</code></td>
+<td>SEO engine tests</td>
+</tr>
+<tr>
+<td><code class="notranslate">npm run test:ts</code></td>
+<td>TypeScript integration tests</td>
+</tr>
+<tr>
+<td><code class="notranslate">pytest tests/python -q</code></td>
+<td>Python analyzer and generator tests</td>
+</tr>
+<tr>
+<td><code class="notranslate">npm run build:extension</code></td>
+<td>Build, verify, and package the Chrome extension</td>
+</tr>
+<tr>
+<td><code class="notranslate">npm run export:schemas</code></td>
+<td>Mirror the canonical <code class="notranslate">schemas/*.json</code> contracts into <code class="notranslate">shared/schemas/</code> for the Python engine</td>
+</tr>
+</tbody>
+</table></markdown-accessiblity-table>
+<h2>Configuration</h2>
+<p>Copy <a href=".env.example"><code class="notranslate">.env.example</code></a> to <code class="notranslate">.env.local</code> and set only what you need.</p>
+<markdown-accessiblity-table><table role="table">
+<thead>
+<tr>
+<th>Variable</th>
+<th>Required</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code class="notranslate">PLATFORM_OPERATOR_TOKEN</code></td>
+<td>Production <code class="notranslate">/platform</code></td>
+<td>Bootstrap operator sign-in token (32+ chars)</td>
+</tr>
+<tr>
+<td><code class="notranslate">PLATFORM_SESSION_SECRET</code></td>
+<td>Production <code class="notranslate">/platform</code></td>
+<td>HMAC key for signed <code class="notranslate">cw_session</code> cookies (32+ chars)</td>
+</tr>
+<tr>
+<td><code class="notranslate">CMS_VAULT_KEY</code></td>
+<td>CMS vault</td>
+<td>Encryption key for stored CMS credentials</td>
+</tr>
+<tr>
+<td><code class="notranslate">ANTHROPIC_API_KEY</code></td>
+<td>Optional</td>
+<td>AI-assisted generation and analysis</td>
+</tr>
+<tr>
+<td><code class="notranslate">SUPABASE_URL</code> / <code class="notranslate">SUPABASE_SERVICE_ROLE_KEY</code></td>
+<td>Optional</td>
+<td>Durable platform storage</td>
+</tr>
+<tr>
+<td><code class="notranslate">SEMRUSH_API_KEY</code></td>
+<td>Optional</td>
+<td>Keyword and competitor data</td>
+</tr>
+<tr>
+<td><code class="notranslate">GOOGLE_SERVICE_ACCOUNT_B64</code></td>
+<td>Optional</td>
+<td>Search Console, Drive, and Docs integrations</td>
+</tr>
+<tr>
+<td><code class="notranslate">ALLOW_SIMULATED_DATA</code></td>
+<td>Never in production</td>
+<td>Enables synthetic demo data for local tests only</td>
+</tr>
+</tbody>
+</table></markdown-accessiblity-table>
+<p>Secrets belong in environment variables or the platform vault — never in the repository.</p>
+<h2>Repository map</h2>
+<pre lang="text" class="notranslate"><code class="notranslate">.
+├── src/
+│   ├── app/                  Next.js App Router pages and API routes
+│   ├── components/           Studio, audit, reporting, and platform UI
+│   ├── core/                 Audit engine, reporting, security, training
+│   ├── lib/                  Platform session, egress guard, rate limits
+│   ├── rules/                Measured HTML audit rules
+│   └── tasks/                Task modules and generators
+├── platform/                 Operator console domain layer
+├── ai/                       Provider routing and AI helpers
+├── cms/                      CMS connectors and credential vault
+├── healing/                  Reviewable self-healing patch plans
+├── chrome-extension/         Manifest V3 extension source and build
+├── python/                   Analyzers, generators, batch tools
+├── api/                      Python HTTP bridge and Pydantic models
+├── schemas/                  Zod schema sources
+├── shared/schemas/           Generated JSON Schema mirror for Python (from schemas/)
+├── rules/                    Standalone audit rule engine
+├── tests/                    Vitest, node:test, pytest, e2e, fixtures
+├── docs/                     Architecture, security, reporting, roadmap
+└── scripts/                  Build, export, and release automation
+</code></pre>
+<p>The canonical placement rules live in <a href="docs/PROJECT_STRUCTURE.md"><code class="notranslate">docs/PROJECT_STRUCTURE.md</code></a>.</p>
+<h2>Documentation</h2>
+<markdown-accessiblity-table><table role="table">
+<thead>
+<tr>
+<th>Document</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="docs/README.md">Documentation index</a></td>
+<td>Start here for the full docs map</td>
+</tr>
+<tr>
+<td><a href="docs/ARCHITECTURE.md">Architecture</a></td>
+<td>System topology, extension, platform, and data contracts</td>
+</tr>
+<tr>
+<td><a href="docs/SPEC.md">Technical specification</a></td>
+<td>Detailed behavior and interfaces</td>
+</tr>
+<tr>
+<td><a href="docs/TESTING.md">Testing</a></td>
+<td>Test suites, husky hooks, and local CI reproduction</td>
+</tr>
+<tr>
+<td><a href="docs/API_REFERENCE.md">API reference</a></td>
+<td>Every HTTP route, auth mechanisms, and error shape</td>
+</tr>
+<tr>
+<td><a href="docs/PACKS.md">Vertical packs</a></td>
+<td>How to author a custom vertical pack</td>
+</tr>
+<tr>
+<td><a href="docs/SECURITY.md">Security</a></td>
+<td>Auth, SSRF, rate limits, local bridges, data integrity</td>
+</tr>
+<tr>
+<td><a href="docs/PLATFORM_RUNTIME.md">Platform runtime</a></td>
+<td>Operator console, durable storage, approvals</td>
+</tr>
+<tr>
+<td><a href="docs/REPORTING.md">Reporting</a></td>
+<td>HTML/PDF/CSV/PPTX export behavior and provenance</td>
+</tr>
+<tr>
+<td><a href="docs/UNIVERSAL_MODE.md">Universal mode</a></td>
+<td>Non-hospitality sites and CMS-agnostic audits</td>
+</tr>
+<tr>
+<td><a href="docs/CMS_INTEGRATIONS.md">CMS integrations</a></td>
+<td>WordPress, Shopify, Webflow, and HTML adapters</td>
+</tr>
+<tr>
+<td><a href="docs/SELF_HEALING_PIPELINE.md">Self-healing pipeline</a></td>
+<td>Patch generation, review, and application</td>
+</tr>
+<tr>
+<td><a href="docs/AI_SEO_BRAIN.md">AI SEO brain</a></td>
+<td>Agents, tools, and routing</td>
+</tr>
+<tr>
+<td><a href="docs/SEO_EXPERT_GUIDE.md">SEO expert guide</a></td>
+<td>Operator workflow</td>
+</tr>
+<tr>
+<td><a href="docs/REPOSITORY_AUDIT.md">Repository audit</a></td>
+<td>Findings, remediation status, and known limitations</td>
+</tr>
+<tr>
+<td><a href="docs/DAILY_SESSION.md">Daily Session</a></td>
+<td>Learn · Build · Community routine, agents, and GitHub permissions</td>
+</tr>
+<tr>
+<td><a href="docs/ROADMAP_UNIVERSAL_AUDIT_AND_CMS_AUTOFIX.md">Roadmap</a></td>
+<td>Phases and remaining work</td>
+</tr>
+<tr>
+<td><a href="CHANGELOG.md">Changelog</a></td>
+<td>Release history</td>
+</tr>
+</tbody>
+</table></markdown-accessiblity-table>
+<h2>Deployment</h2>
+<ul>
+<li><strong>Web app:</strong> Vercel production at <a href="https://seo-studio-one.vercel.app" rel="nofollow">seo-studio-one.vercel.app</a>.</li>
+<li><strong>CI:</strong> <a href=".github/workflows/ci.yml"><code class="notranslate">.github/workflows/ci.yml</code></a> runs on every push and pull request.</li>
+<li><strong>Extension releases:</strong> <a href=".github/workflows/auto-release.yml"><code class="notranslate">.github/workflows/auto-release.yml</code></a> builds and attaches <code class="notranslate">seo-studio.zip</code> when the manifest version changes.</li>
+<li><strong>Updates:</strong> <code class="notranslate">updates.xml</code> and the packaged ZIP are served from <code class="notranslate">public/</code>.</li>
+</ul>
+<h2>Contributing</h2>
+<p>Contributions are welcome. Read <a href="CONTRIBUTING.md"><code class="notranslate">CONTRIBUTING.md</code></a> and the <a href="CODE_OF_CONDUCT.md"><code class="notranslate">CODE_OF_CONDUCT.md</code></a> before opening a pull request.</p>
+<h2>Security</h2>
+<p>Do not report vulnerabilities in public issues. See <a href="docs/SECURITY.md"><code class="notranslate">docs/SECURITY.md</code></a> for the private reporting process and supported versions.</p>
+<h2>License</h2>
+<p><a href="LICENSE">MIT</a> © Nurunnobe Jisan.</p></article>
+<footer><a href="https://github.com/ZiadtahaM/SEO-Studio">View on GitHub</a></footer>
+</main></body></html>
